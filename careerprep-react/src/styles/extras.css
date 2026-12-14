@@ -1,0 +1,32 @@
+/* Small additions needed by the React version (image array features). */
+.illus .hero-img { width: 100%; height: auto; display: block; }
+.illus .hero-img[hidden] { display: none; }
+.slide-dots { display: flex; gap: 8px; justify-content: center; margin-top: 10px; }
+.slide-dots button { width: 10px; height: 10px; padding: 0; border-radius: 50%; border: 1px solid var(--accent); background: transparent; cursor: pointer; }
+.slide-dots button.on { background: var(--accent); }
+.course-thumb { width: 100%; height: 120px; object-fit: cover; border-radius: 12px; display: block; }
+
+/* ---------- Resume builder templates ---------- */
+#paper { --acc: #0f9d8c; }
+#paper header { border-bottom-color: var(--acc); }
+#paper h2 { color: var(--acc); }
+#paper .headline { font-style: italic; color: #333; margin: 0 0 2px; }
+#paper.font-sans, #paper.font-sans h1, #paper.font-sans h2 { font-family: Calibri, Arial, Helvetica, sans-serif; }
+#paper.tpl-modern header { background: var(--acc); margin: -36px -40px 14px; padding: 26px 40px 18px; border: 0; border-radius: 8px 8px 0 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+#paper.tpl-modern header h1, #paper.tpl-modern header p { color: #fff; }
+#paper.tpl-modern h2 { border-bottom: 0; background: color-mix(in srgb, var(--acc) 14%, #fff); padding: 3px 8px; border-radius: 4px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+#paper.tpl-compact { font-size: 12px; line-height: 1.35; padding: 26px 30px; }
+#paper.tpl-compact h1 { font-size: 22px; }
+#paper.tpl-compact h2 { margin: 9px 0 4px; }
+#paper.tpl-compact .ri { margin-bottom: 5px; }
+.rlabel { font-weight: 600; font-size: .85rem; margin: 12px 0 6px; }
+.swatches { display: flex; gap: 10px; flex-wrap: wrap; }
+.swatch { width: 30px; height: 30px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; padding: 0; }
+.swatch.on { outline: 3px solid var(--accent-2, #22d3ee); outline-offset: 2px; }
+.rcheck { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 4px; font-size: .9rem; }
+.rcheck li { opacity: .75; } .rcheck li.ok { opacity: 1; }
+@media print {
+  #paper.tpl-modern header { margin: 0 0 14px; padding: 18px 24px; }
+  #paper.tpl-compact { padding: 0; }
+}
+.toast.bad { border-color: #e11d48; }
